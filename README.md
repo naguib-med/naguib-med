@@ -1,7 +1,7 @@
 <h1 align="center">👋 Naguib Mohamed Mahamoud</h1>
 
 <p align="center">
-  <b>DevOps & DevSecOps Engineer · Cloud & Security · Disponible pour un CDI</b>
+  <b>DevOps & DevSecOps Engineer · Cloud & Security</b>
 </p>
 
 <p align="center">
